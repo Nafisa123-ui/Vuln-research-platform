@@ -1,0 +1,68 @@
+body{
+background:linear-gradient(135deg,#62656f,#A7C7E7);
+}
+
+.card{
+background:#1e293b;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,255,200,0.15);
+}
+
+.stat{
+text-align:center;
+padding:20px;
+}
+
+.danger{
+border-left:5px solid red;
+}
+
+.vuln-card:hover{
+transform:scale(1.02);
+transition:0.3s;
+}
+
+.severity{
+background:#22c55e;
+}
+
+input, textarea, select{
+    background:#ffffff;
+    width:20%;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    text-align: center;
+}
+
+.action-container{
+    width:25%;
+    margin:auto;
+    text-align:center;
+}
+
+.action-container .severity{
+    display:block;
+    margin-bottom:10px;
+    font-size:14px;
+    padding:8px 12px;
+}
+
+.action-btn{
+    width:100%;
+    font-weight:600;
+}
+
+.warning{
+border-left:5px solid orange;
+}
+
+.stat{
+padding:20px;
+border-radius:12px;
+background:#1e293b;
+}
+
+
